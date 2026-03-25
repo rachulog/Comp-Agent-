@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+selenium
+playwright
+jinja2
+beautifulsoup4
+requests
+aiohttp
+lxml
+google-search-results
+faiss-cpu
+scikit-learn
+numpy

@@ -1,0 +1,250 @@
+[
+  {
+    "id": "p001",
+    "name": "Wishcare Hair Serum",
+    "brand": "Wishcare",
+    "category": "haircare",
+    "attributes": {
+      "type": "serum",
+      "concern": "frizz",
+      "size": "50ml"
+    },
+    "keywords": [
+      "hair serum",
+      "anti frizz",
+      "smooth",
+      "shine"
+    ],
+    "retailers": [
+      "amazon",
+      "ebay"
+    ]
+  },
+  {
+    "id": "p002",
+    "name": "Loreal Extraordinary Oil",
+    "brand": "Loreal",
+    "category": "haircare",
+    "attributes": {
+      "type": "hair oil",
+      "concern": "dryness",
+      "size": "100ml"
+    },
+    "keywords": [
+      "hair oil",
+      "nourish",
+      "shine"
+    ],
+    "retailers": [
+      "amazon",
+      "boots",
+      "ebay"
+    ]
+  },
+  {
+    "id": "p003",
+    "name": "Apple iPhone 15 Pro",
+    "brand": "Apple",
+    "category": "smartphone",
+    "attributes": {
+      "storage": "256GB",
+      "color": "black",
+      "model": "15 Pro"
+    },
+    "keywords": [
+      "iphone",
+      "ios",
+      "apple",
+      "smartphone"
+    ],
+    "retailers": [
+      "amazon",
+      "currys",
+      "ebay"
+    ]
+  },
+  {
+    "id": "p004",
+    "name": "Apple iPhone 15",
+    "brand": "Apple",
+    "category": "smartphone",
+    "attributes": {
+      "storage": "128GB",
+      "color": "blue",
+      "model": "15"
+    },
+    "keywords": [
+      "iphone",
+      "ios",
+      "apple"
+    ],
+    "retailers": [
+      "amazon",
+      "currys",
+      "ebay"
+    ]
+  },
+  {
+    "id": "p005",
+    "name": "Samsung Galaxy S24",
+    "brand": "Samsung",
+    "category": "smartphone",
+    "attributes": {
+      "storage": "256GB",
+      "color": "black",
+      "model": "S24"
+    },
+    "keywords": [
+      "android",
+      "samsung",
+      "smartphone"
+    ],
+    "retailers": [
+      "amazon",
+      "currys",
+      "ebay"
+    ]
+  },
+  {
+    "id": "p006",
+    "name": "MacBook Air M2",
+    "brand": "Apple",
+    "category": "laptop",
+    "attributes": {
+      "ram": "16GB",
+      "storage": "512GB",
+      "processor": "M2"
+    },
+    "keywords": [
+      "laptop",
+      "macbook",
+      "apple"
+    ],
+    "retailers": [
+      "amazon",
+      "currys",
+      "scan"
+    ]
+  },
+  {
+    "id": "p007",
+    "name": "Dell XPS 13",
+    "brand": "Dell",
+    "category": "laptop",
+    "attributes": {
+      "ram": "16GB",
+      "storage": "512GB",
+      "processor": "Intel i7"
+    },
+    "keywords": [
+      "laptop",
+      "ultrabook",
+      "dell"
+    ],
+    "retailers": [
+      "amazon",
+      "currys",
+      "scan",
+      "ebay"
+    ]
+  },
+  {
+    "id": "p008",
+    "name": "3 Seater Fabric Sofa",
+    "brand": "Generic",
+    "category": "furniture",
+    "attributes": {
+      "size": "3 seater",
+      "color": "grey",
+      "material": "fabric"
+    },
+    "keywords": [
+      "sofa",
+      "couch",
+      "living room"
+    ],
+    "retailers": [
+      "ikea",
+      "argos",
+      "amazon"
+    ]
+  },
+  {
+    "id": "p009",
+    "name": "Wholemeal Bread Loaf",
+    "brand": "Bakery",
+    "category": "grocery",
+    "attributes": {
+      "type": "wholemeal",
+      "size": "800g"
+    },
+    "keywords": [
+      "bread",
+      "grocery",
+      "bakery"
+    ],
+    "retailers": [
+      "tesco",
+      "supervalu",
+      "dunnes"
+    ]
+  },
+  {
+    "id": "p010",
+    "name": "Matte Lipstick",
+    "brand": "Maybelline",
+    "category": "cosmetics",
+    "attributes": {
+      "finish": "matte",
+      "color": "red"
+    },
+    "keywords": [
+      "lipstick",
+      "makeup",
+      "cosmetic"
+    ],
+    "retailers": [
+      "boots",
+      "superdrug",
+      "amazon"
+    ]
+  },
+  {
+    "id": "p1",
+    "name": "Samsung Galaxy Z Fold 5",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "attributes": {
+      "type": "foldable",
+      "color": "Phantom Black"
+    },
+    "keywords": [
+      "samsung",
+      "galaxy",
+      "foldable"
+    ],
+    "retailers": [
+      "amazon",
+      "currys"
+    ]
+  },
+  {
+    "id": "p2",
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "audio",
+    "attributes": {
+      "type": "headphones",
+      "color": "Black"
+    },
+    "keywords": [
+      "sony",
+      "headphones",
+      "wireless"
+    ],
+    "retailers": [
+      "amazon",
+      "ebay"
+    ]
+  }
+]

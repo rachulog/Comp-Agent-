@@ -1,0 +1,372 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    background: #f5f5f5;
+    height: 100vh;
+    display: flex;
+}
+
+.main-wrapper {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.sidebar {
+    width: 250px;
+    background: white;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+    overflow-y: auto;
+    flex-shrink: 0;
+}
+
+.chat-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    background: #667eea;
+    color: white;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+    flex-shrink: 0;
+}
+
+.chat-header h1 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.chat-header p {
+    font-size: 13px;
+}
+
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.message {
+    display: flex;
+    margin-bottom: 5px;
+}
+
+.message.user-message {
+    justify-content: flex-end;
+}
+
+.message.user-message .message-content {
+    background: #667eea;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    max-width: 70%;
+    word-wrap: break-word;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.message.bot-message {
+    justify-content: flex-start;
+}
+
+.message.bot-message .message-content {
+    background: #f0f0f0;
+    color: #222;
+    padding: 15px;
+    border-radius: 8px;
+    max-width: 85%;
+    word-wrap: break-word;
+    word-break: break-word;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+/* Filter buttons */
+.filter-btn {
+    display: inline-block;
+    margin: 2px 4px;
+    padding: 6px 12px;
+    background: #E7F5FF;
+    border: 1px solid #5C7CFA;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    color: #5C7CFA;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.filter-btn:hover {
+    background: #D0EBFF;
+    transform: scale(1.05);
+}
+
+.filter-btn:active {
+    background: #A5D8FF;
+}
+
+/* Variant selection buttons */
+.variant-btn {
+    display: inline-block;
+    margin: 4px;
+    padding: 10px 16px;
+    background: white;
+    border: 2px solid #5C7CFA;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #5C7CFA;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.variant-btn:hover {
+    background: #E7F5FF;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(92, 124, 250, 0.2);
+}
+
+.variant-btn:active {
+    transform: translateY(0);
+    background: #D0EBFF;
+}
+
+.website-chip.selected {
+    background: #5C7CFA;
+    color: #fff;
+    border-color: #5C7CFA;
+    box-shadow: 0 4px 8px rgba(92, 124, 250, 0.3);
+}
+
+.website-apply-btn {
+    background: linear-gradient(135deg, #4c6ef5 0%, #364fc7 100%);
+    color: #fff;
+    border-color: #364fc7;
+}
+
+.website-apply-btn:hover {
+    background: linear-gradient(135deg, #3b5bdb 0%, #2f45b0 100%);
+    color: #fff;
+}
+
+/* Price result cards */
+.price-result {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+.price-result.cheapest {
+    border-left: 4px solid #27AE60;
+    background: #E8F8F5;
+}
+
+.price-result-header {
+    font-weight: bold;
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.price-result-cheapest {
+    color: #27AE60;
+    font-weight: bold;
+}
+
+.price-result-price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #2C3E50;
+    margin-bottom: 6px;
+}
+
+.price-result-diff {
+    color: #E17055;
+    font-size: 13px;
+    margin-left: 8px;
+}
+
+.price-result-link {
+    display: inline-block;
+    margin-top: 8px;
+}
+
+.price-result-link a {
+    color: #5C7CFA;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    background: #EEF2FF;
+    transition: background 0.2s;
+    margin-right: 6px;
+}
+
+.price-result-link a:hover {
+    background: #D5E0FF;
+}
+
+.add-to-cart-btn {
+    background: linear-gradient(135deg, #27AE60 0%, #1E8449 100%);
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.add-to-cart-btn:hover {
+    background: linear-gradient(135deg, #1E8449 0%, #145A32 100%);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}
+
+.add-to-cart-btn:active {
+    transform: translateY(0);
+}
+
+.add-to-cart-btn:disabled {
+    background: #95A5A6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.chat-input-area {
+    padding: 15px;
+    border-top: 1px solid #ddd;
+    background: white;
+    flex-shrink: 0;
+}
+
+.input-wrapper {
+    display: flex;
+    gap: 10px;
+}
+
+.input-wrapper input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.input-wrapper input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.input-wrapper button {
+    padding: 10px 16px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.input-wrapper button:hover {
+    background: #5568d3;
+}
+
+/* Welcome message styles */
+.welcome-message .message-content {
+    background: white;
+    max-width: 100%;
+    width: 100%;
+    padding: 0;
+}
+
+.greeting {
+    background: #667eea;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.greeting h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.features {
+    padding: 15px;
+    background: #f9f9f9;
+}
+
+.feature {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.feature-icon {
+    font-size: 20px;
+    min-width: 30px;
+}
+
+.feature-text {
+    font-size: 13px;
+}
+
+.feature-text strong {
+    display: block;
+    color: #333;
+}
+
+/* Typing indicator */
+.typing {
+    display: flex;
+    gap: 4px;
+}
+
+.typing span {
+    width: 8px;
+    height: 8px;
+    background: #999;
+    border-radius: 50%;
+    animation: pulse 1.4s infinite;
+}
+
+.typing span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.typing span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes pulse {
+    0%, 60%, 100% {
+        opacity: 0.3;
+    }
+    30% {
+        opacity: 1;
+    }
+}

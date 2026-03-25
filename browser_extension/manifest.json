@@ -1,0 +1,77 @@
+{
+  "manifest_version": 3,
+  "name": "Price Comparison Cart Assistant",
+  "version": "1.0.0",
+  "description": "Automatically add best-priced products to retailer carts",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.tesco.com/*",
+    "https://www.dunnesstores.com/*",
+    "https://shop.supervalu.ie/*",
+    "https://www.lidl.ie/*",
+    "https://www.aldi.ie/*",
+    "https://www.amazon.co.uk/*",
+    "https://www.ebay.ie/*",
+    "https://www.currys.ie/*",
+    "http://127.0.0.1:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://127.0.0.1:8000/*"],
+      "js": ["content-trigger-bridge.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://www.tesco.com/*"],
+      "js": ["content-tesco.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://www.dunnesstores.com/*"],
+      "js": ["content-dunnes.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://shop.supervalu.ie/*"],
+      "js": ["content-supervalu.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://www.lidl.ie/*"],
+      "js": ["content-lidl.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://www.aldi.ie/*"],
+      "js": ["content-aldi.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://www.amazon.co.uk/*"],
+      "js": ["content-amazon.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://www.ebay.ie/*"],
+      "js": ["content-ebay.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://www.currys.ie/*"],
+      "js": ["content-currys.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": []
+}
